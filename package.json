@@ -1,0 +1,24 @@
+{
+  "name": "iftassignment",
+  "version": "1.0.0",
+  "description": "This is my first project using GIT. Yay!!",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/calebclaytor/IFTAssignment.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/calebclaytor/IFTAssignment/issues"
+  },
+  "homepage": "https://github.com/calebclaytor/IFTAssignment#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
